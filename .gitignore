@@ -1,0 +1,18 @@
+# Terraform provider binaries
+**/.terraform/*
+
+# State files (sensitive data hota hai)
+*.tfstate
+*.tfstate.*
+
+# Crash logs & override files
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Var files with secrets
+*.tfvars
+*.tfvars.json
